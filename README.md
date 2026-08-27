@@ -4,7 +4,7 @@
 [![PyPI](https://img.shields.io/pypi/v/amjax.svg)](https://pypi.org/project/amjax/)
 [![Python](https://img.shields.io/pypi/pyversions/amjax.svg)](https://pypi.org/project/amjax/)
 [![License](https://img.shields.io/github/license/vboussange/AMJax.svg)](https://github.com/vboussange/AMJax/blob/main/LICENSE)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22129756.svg)](https://doi.org/10.5281/zenodo.22129756)
 
 <p align="center">
   <img src="assets/logo.svg" alt="AMJax logo" width="720">
